@@ -1,1 +1,1 @@
-Welcome to the QuickCAML wiki!
+[Query settings and options](/inclinetechnical/QuickCAML/wiki/Query-Options)
