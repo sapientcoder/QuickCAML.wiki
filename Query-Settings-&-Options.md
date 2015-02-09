@@ -11,7 +11,7 @@ QuickCAML provides the following query settings for you to adjust as needed:
 
 ## Query Options
 
-QuickCAML provides several query options to change how your query is interpreted by SharePoint. The query options provided by QuickCAML are:
+QuickCAML also provides several query options to change how your query is interpreted by SharePoint. The query options provided by QuickCAML are:
 
 * Dates in UTC
 * Expand Recurrence
